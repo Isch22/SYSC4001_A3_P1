@@ -127,7 +127,7 @@ std::tuple<std::string /* add std::string for bonus mark */ > run_simulation(std
             }
         }
 
-        // 2) Execute 1 ms on the CPU for the current RUNNING process.
+        // Execute 1 ms on the CPU
         if (running.state == RUNNING) {
             // Consume 1 ms of CPU time
             if (running.remaining_time > 0) {
