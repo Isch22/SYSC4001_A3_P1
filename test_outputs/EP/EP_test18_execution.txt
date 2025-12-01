@@ -1,0 +1,46 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                 0 | 30 |       NEW |     READY |
+|                 0 | 30 |     READY |   RUNNING |
+|                 5 | 31 |       NEW |     READY |
+|                 7 | 30 |   RUNNING |   WAITING |
+|                 7 | 31 |     READY |   RUNNING |
+|                10 | 32 |       NEW |     READY |
+|                10 | 30 |   WAITING |     READY |
+|                14 | 31 |   RUNNING |   WAITING |
+|                14 | 30 |     READY |   RUNNING |
+|                15 | 33 |       NEW |     READY |
+|                17 | 31 |   WAITING |     READY |
+|                21 | 30 |   RUNNING |   WAITING |
+|                21 | 31 |     READY |   RUNNING |
+|                24 | 30 |   WAITING |     READY |
+|                28 | 31 |   RUNNING |   WAITING |
+|                28 | 30 |     READY |   RUNNING |
+|                31 | 31 |   WAITING |     READY |
+|                35 | 30 |   RUNNING |   WAITING |
+|                35 | 31 |     READY |   RUNNING |
+|                38 | 30 |   WAITING |     READY |
+|                42 | 31 |   RUNNING |   WAITING |
+|                42 | 30 |     READY |   RUNNING |
+|                45 | 31 |   WAITING |     READY |
+|                49 | 30 |   RUNNING |   WAITING |
+|                49 | 31 |     READY |   RUNNING |
+|                52 | 30 |   WAITING |     READY |
+|                56 | 31 |   RUNNING |   WAITING |
+|                56 | 30 |     READY |   RUNNING |
+|                59 | 31 |   WAITING |     READY |
+|                63 | 30 |   RUNNING |   WAITING |
+|                63 | 31 |     READY |   RUNNING |
+|                66 | 30 |   WAITING |     READY |
+|                70 | 31 |   RUNNING |   WAITING |
+|                70 | 30 |     READY |   RUNNING |
+|                73 | 31 |   WAITING |     READY |
+|                75 | 30 |   RUNNING |TERMINATED |
+|                75 | 31 |     READY |   RUNNING |
+|                80 | 31 |   RUNNING |TERMINATED |
+|                80 | 32 |     READY |   RUNNING |
+|               120 | 32 |   RUNNING |TERMINATED |
+|               120 | 33 |     READY |   RUNNING |
+|               160 | 33 |   RUNNING |TERMINATED |
++------------------------------------------------+

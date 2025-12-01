@@ -1,0 +1,79 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                 0 | 10 |       NEW |     READY |
+|                 0 | 11 |       NEW |     READY |
+|                 0 | 12 |       NEW |     READY |
+|                 0 | 10 |     READY |   RUNNING |
+|                 5 | 10 |   RUNNING |   WAITING |
+|                 5 | 11 |     READY |   RUNNING |
+|                 7 | 10 |   WAITING |     READY |
+|                10 | 11 |   RUNNING |   WAITING |
+|                10 | 13 |       NEW |     READY |
+|                10 | 10 |     READY |   RUNNING |
+|                12 | 11 |   WAITING |     READY |
+|                15 | 10 |   RUNNING |   WAITING |
+|                15 | 14 |       NEW |     READY |
+|                15 | 11 |     READY |   RUNNING |
+|                17 | 10 |   WAITING |     READY |
+|                20 | 11 |   RUNNING |   WAITING |
+|                20 | 10 |     READY |   RUNNING |
+|                22 | 11 |   WAITING |     READY |
+|                25 | 10 |   RUNNING |   WAITING |
+|                25 | 11 |     READY |   RUNNING |
+|                27 | 10 |   WAITING |     READY |
+|                30 | 11 |   RUNNING |   WAITING |
+|                30 | 10 |     READY |   RUNNING |
+|                32 | 11 |   WAITING |     READY |
+|                35 | 10 |   RUNNING |   WAITING |
+|                35 | 11 |     READY |   RUNNING |
+|                37 | 10 |   WAITING |     READY |
+|                40 | 11 |   RUNNING |   WAITING |
+|                40 | 10 |     READY |   RUNNING |
+|                42 | 11 |   WAITING |     READY |
+|                45 | 10 |   RUNNING |TERMINATED |
+|                45 | 11 |     READY |   RUNNING |
+|                50 | 11 |   RUNNING |TERMINATED |
+|                50 | 12 |     READY |   RUNNING |
+|                55 | 12 |   RUNNING |   WAITING |
+|                55 | 13 |     READY |   RUNNING |
+|                57 | 12 |   WAITING |     READY |
+|                59 | 13 |   RUNNING |   WAITING |
+|                59 | 12 |     READY |   RUNNING |
+|                62 | 13 |   WAITING |     READY |
+|                64 | 12 |   RUNNING |   WAITING |
+|                64 | 13 |     READY |   RUNNING |
+|                66 | 12 |   WAITING |     READY |
+|                68 | 13 |   RUNNING |   WAITING |
+|                68 | 12 |     READY |   RUNNING |
+|                71 | 13 |   WAITING |     READY |
+|                73 | 12 |   RUNNING |   WAITING |
+|                73 | 13 |     READY |   RUNNING |
+|                75 | 12 |   WAITING |     READY |
+|                77 | 13 |   RUNNING |   WAITING |
+|                77 | 12 |     READY |   RUNNING |
+|                80 | 13 |   WAITING |     READY |
+|                82 | 12 |   RUNNING |   WAITING |
+|                82 | 13 |     READY |   RUNNING |
+|                84 | 12 |   WAITING |     READY |
+|                86 | 13 |   RUNNING |   WAITING |
+|                86 | 12 |     READY |   RUNNING |
+|                89 | 13 |   WAITING |     READY |
+|                91 | 12 |   RUNNING |TERMINATED |
+|                91 | 13 |     READY |   RUNNING |
+|                95 | 13 |   RUNNING |TERMINATED |
+|                95 | 14 |     READY |   RUNNING |
+|                98 | 14 |   RUNNING |   WAITING |
+|               102 | 14 |   WAITING |     READY |
+|               102 | 14 |     READY |   RUNNING |
+|               105 | 14 |   RUNNING |   WAITING |
+|               109 | 14 |   WAITING |     READY |
+|               109 | 14 |     READY |   RUNNING |
+|               112 | 14 |   RUNNING |   WAITING |
+|               116 | 14 |   WAITING |     READY |
+|               116 | 14 |     READY |   RUNNING |
+|               119 | 14 |   RUNNING |   WAITING |
+|               123 | 14 |   WAITING |     READY |
+|               123 | 14 |     READY |   RUNNING |
+|               126 | 14 |   RUNNING |TERMINATED |
++------------------------------------------------+

@@ -1,0 +1,49 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                 0 |  3 |       NEW |     READY |
+|                 0 |  3 |     READY |   RUNNING |
+|                 5 |  4 |       NEW |     READY |
+|                 8 |  3 |   RUNNING |   WAITING |
+|                 8 |  4 |     READY |   RUNNING |
+|                10 |  5 |       NEW |     READY |
+|                12 |  3 |   WAITING |     READY |
+|                16 |  4 |   RUNNING |   WAITING |
+|                16 |  3 |     READY |   RUNNING |
+|                20 |  4 |   WAITING |     READY |
+|                24 |  3 |   RUNNING |   WAITING |
+|                24 |  4 |     READY |   RUNNING |
+|                28 |  3 |   WAITING |     READY |
+|                32 |  4 |   RUNNING |   WAITING |
+|                32 |  3 |     READY |   RUNNING |
+|                36 |  4 |   WAITING |     READY |
+|                40 |  3 |   RUNNING |   WAITING |
+|                40 |  4 |     READY |   RUNNING |
+|                44 |  3 |   WAITING |     READY |
+|                48 |  4 |   RUNNING |   WAITING |
+|                48 |  3 |     READY |   RUNNING |
+|                52 |  4 |   WAITING |     READY |
+|                56 |  3 |   RUNNING |   WAITING |
+|                56 |  4 |     READY |   RUNNING |
+|                60 |  3 |   WAITING |     READY |
+|                64 |  4 |   RUNNING |   WAITING |
+|                64 |  3 |     READY |   RUNNING |
+|                68 |  4 |   WAITING |     READY |
+|                72 |  3 |   RUNNING |TERMINATED |
+|                72 |  4 |     READY |   RUNNING |
+|                80 |  4 |   RUNNING |TERMINATED |
+|                80 |  5 |     READY |   RUNNING |
+|                88 |  5 |   RUNNING |   WAITING |
+|                92 |  5 |   WAITING |     READY |
+|                92 |  5 |     READY |   RUNNING |
+|               100 |  5 |   RUNNING |   WAITING |
+|               104 |  5 |   WAITING |     READY |
+|               104 |  5 |     READY |   RUNNING |
+|               112 |  5 |   RUNNING |   WAITING |
+|               116 |  5 |   WAITING |     READY |
+|               116 |  5 |     READY |   RUNNING |
+|               124 |  5 |   RUNNING |   WAITING |
+|               128 |  5 |   WAITING |     READY |
+|               128 |  5 |     READY |   RUNNING |
+|               136 |  5 |   RUNNING |TERMINATED |
++------------------------------------------------+

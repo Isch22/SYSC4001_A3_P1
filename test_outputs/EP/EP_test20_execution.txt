@@ -1,0 +1,40 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                 0 |100 |       NEW |     READY |
+|                 0 |101 |       NEW |     READY |
+|                 0 |100 |     READY |   RUNNING |
+|                 2 |100 |   RUNNING |   WAITING |
+|                 2 |101 |     READY |   RUNNING |
+|                 3 |100 |   WAITING |     READY |
+|                 4 |101 |   RUNNING |   WAITING |
+|                 4 |100 |     READY |   RUNNING |
+|                 5 |102 |       NEW |     READY |
+|                 5 |103 |       NEW |     READY |
+|                 5 |101 |   WAITING |     READY |
+|                 6 |100 |   RUNNING |   WAITING |
+|                 6 |101 |     READY |   RUNNING |
+|                 7 |100 |   WAITING |     READY |
+|                 8 |101 |   RUNNING |   WAITING |
+|                 8 |100 |     READY |   RUNNING |
+|                 9 |101 |   WAITING |     READY |
+|                10 |100 |   RUNNING |   WAITING |
+|                10 |101 |     READY |   RUNNING |
+|                11 |100 |   WAITING |     READY |
+|                12 |101 |   RUNNING |   WAITING |
+|                12 |100 |     READY |   RUNNING |
+|                13 |101 |   WAITING |     READY |
+|                14 |100 |   RUNNING |   WAITING |
+|                14 |101 |     READY |   RUNNING |
+|                15 |100 |   WAITING |     READY |
+|                16 |101 |   RUNNING |   WAITING |
+|                16 |100 |     READY |   RUNNING |
+|                17 |101 |   WAITING |     READY |
+|                18 |100 |   RUNNING |TERMINATED |
+|                18 |101 |     READY |   RUNNING |
+|                20 |101 |   RUNNING |TERMINATED |
+|                20 |102 |     READY |   RUNNING |
+|                30 |102 |   RUNNING |TERMINATED |
+|                30 |103 |     READY |   RUNNING |
+|                40 |103 |   RUNNING |TERMINATED |
++------------------------------------------------+

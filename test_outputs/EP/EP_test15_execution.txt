@@ -1,0 +1,64 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                 0 |  1 |       NEW |     READY |
+|                 0 |  1 |     READY |   RUNNING |
+|                 3 |  2 |       NEW |     READY |
+|                 4 |  1 |   RUNNING |   WAITING |
+|                 4 |  2 |     READY |   RUNNING |
+|                 6 |  3 |       NEW |     READY |
+|                 6 |  1 |   WAITING |     READY |
+|                 8 |  2 |   RUNNING |   WAITING |
+|                 8 |  1 |     READY |   RUNNING |
+|                 9 |  4 |       NEW |     READY |
+|                10 |  2 |   WAITING |     READY |
+|                12 |  1 |   RUNNING |   WAITING |
+|                12 |  2 |     READY |   RUNNING |
+|                14 |  1 |   WAITING |     READY |
+|                16 |  2 |   RUNNING |   WAITING |
+|                16 |  1 |     READY |   RUNNING |
+|                18 |  2 |   WAITING |     READY |
+|                20 |  1 |   RUNNING |   WAITING |
+|                20 |  2 |     READY |   RUNNING |
+|                22 |  1 |   WAITING |     READY |
+|                24 |  2 |   RUNNING |   WAITING |
+|                24 |  1 |     READY |   RUNNING |
+|                26 |  2 |   WAITING |     READY |
+|                28 |  1 |   RUNNING |   WAITING |
+|                28 |  2 |     READY |   RUNNING |
+|                30 |  1 |   WAITING |     READY |
+|                32 |  2 |   RUNNING |   WAITING |
+|                32 |  1 |     READY |   RUNNING |
+|                34 |  2 |   WAITING |     READY |
+|                36 |  1 |   RUNNING |TERMINATED |
+|                36 |  2 |     READY |   RUNNING |
+|                40 |  2 |   RUNNING |TERMINATED |
+|                40 |  3 |     READY |   RUNNING |
+|                44 |  3 |   RUNNING |   WAITING |
+|                44 |  4 |     READY |   RUNNING |
+|                46 |  3 |   WAITING |     READY |
+|                48 |  4 |   RUNNING |   WAITING |
+|                48 |  3 |     READY |   RUNNING |
+|                50 |  4 |   WAITING |     READY |
+|                52 |  3 |   RUNNING |   WAITING |
+|                52 |  4 |     READY |   RUNNING |
+|                54 |  3 |   WAITING |     READY |
+|                56 |  4 |   RUNNING |   WAITING |
+|                56 |  3 |     READY |   RUNNING |
+|                58 |  4 |   WAITING |     READY |
+|                60 |  3 |   RUNNING |   WAITING |
+|                60 |  4 |     READY |   RUNNING |
+|                62 |  3 |   WAITING |     READY |
+|                64 |  4 |   RUNNING |   WAITING |
+|                64 |  3 |     READY |   RUNNING |
+|                66 |  4 |   WAITING |     READY |
+|                68 |  3 |   RUNNING |   WAITING |
+|                68 |  4 |     READY |   RUNNING |
+|                70 |  3 |   WAITING |     READY |
+|                72 |  4 |   RUNNING |   WAITING |
+|                72 |  3 |     READY |   RUNNING |
+|                74 |  4 |   WAITING |     READY |
+|                76 |  3 |   RUNNING |TERMINATED |
+|                76 |  4 |     READY |   RUNNING |
+|                80 |  4 |   RUNNING |TERMINATED |
++------------------------------------------------+
